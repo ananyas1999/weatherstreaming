@@ -40,10 +40,14 @@ def weatherapifunction(myTimer: func.TimerRequest) -> None:
 
     # Function to handle the API response
     def handle_response(response):
-        if response.status_code == 200:
-            return response.json()
-        else:
-            return f"Error: {response.status_code}, {response.text}"
+        if response.status_code != 200:
+            logging.error(
+                "Weather API request failed with status %s: %s",
+                response.status_code,
+                response.text,
+            )
+            response.raise_for_status()
+        return response.json()
 
     # Function to get current weather and air quality data
     def get_current_weather(base_url, api_key, location):
@@ -53,7 +57,7 @@ def weatherapifunction(myTimer: func.TimerRequest) -> None:
             'q': location,
             "aqi": 'yes'
         }
-        response = requests.get(current_weather_url, params=params)
+        response = requests.get(current_weather_url, params=params, timeout=30)
         return handle_response(response)
 
     # Function to get Forecast Data
@@ -64,7 +68,7 @@ def weatherapifunction(myTimer: func.TimerRequest) -> None:
             "q": location,
             "days": days,
         }
-        response = requests.get(forecast_url, params=params)
+        response = requests.get(forecast_url, params=params, timeout=30)
         return handle_response(response)
 
     # Function to get Alerts
@@ -75,7 +79,7 @@ def weatherapifunction(myTimer: func.TimerRequest) -> None:
             'q': location,
             "alerts": 'yes'
         }
-        response = requests.get(alerts_url, params=params)
+        response = requests.get(alerts_url, params=params, timeout=30)
         return handle_response(response)
 
     # Flatten and merge the data
