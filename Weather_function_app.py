@@ -152,7 +152,7 @@ def weatherapifunction(myTimer: func.TimerRequest) -> None:
     # Main program
     def fetch_weather_data():
 
-        base_url = "http://api.weatherapi.com/v1/"
+        base_url = "https://api.weatherapi.com/v1"
         location = "Chennai"  # You can replace with any city name based on your preference
 
         # Fetch the API key from Key Vault
