@@ -51,7 +51,7 @@ import json
 weatherapikey = dbutils.secrets.get(scope="key-vault-scope", key="weatherapikey")
 location = "Chennai"  # You can replace with city name based on your preference
 
-base_url = "http://api.weatherapi.com/v1/"
+base_url = "https://api.weatherapi.com/v1"
 
 current_weather_url = f"{base_url}/current.json"
 
@@ -182,7 +182,7 @@ def flatten_data(current_weather, forecast_weather, alerts):
 # Main program
 def fetch_weather_data():
 
-    base_url = "http://api.weatherapi.com/v1/"
+    base_url = "https://api.weatherapi.com/v1"
     location = "Chennai"  # You can replace with any city name based on your preference
     weatherapikey = dbutils.secrets.get(scope="key-vault-scope", key="weatherapikey")
 
@@ -329,7 +329,7 @@ def flatten_data(current_weather, forecast_weather, alerts):
 # Main program
 def fetch_weather_data():
 
-    base_url = "http://api.weatherapi.com/v1/"
+    base_url = "https://api.weatherapi.com/v1"
     location = "Chennai"  # You can replace with any city name based on your preference
     weatherapikey = dbutils.secrets.get(scope="key-vault-scope", key="weatherapikey")
 
@@ -477,7 +477,7 @@ def flatten_data(current_weather, forecast_weather, alerts):
 
 def fetch_weather_data():
 
-    base_url = "http://api.weatherapi.com/v1/"
+    base_url = "https://api.weatherapi.com/v1"
     location = "Chennai" # You can replace with any city name based on your preference
     weatherapikey = dbutils.secrets.get(scope="key-vault-scope", key="weatherapikey")
 
@@ -644,7 +644,7 @@ def flatten_data(current_weather, forecast_weather, alerts):
 
 def fetch_weather_data():
 
-    base_url = "http://api.weatherapi.com/v1/"
+    base_url = "https://api.weatherapi.com/v1"
     location = "Chennai"  # You can replace with any city name based on your preference
     weatherapikey = dbutils.secrets.get(scope="key-vault-scope", key="weatherapikey")
 
