@@ -405,7 +405,7 @@ def get_forecast_weather(base_url, api_key, location, days):
 
 # Function to get Alerts
 def get_alerts(base_url, api_key, location):
-    alerts_url = f"{base_url}/forecast.json"
+    alerts_url = f"{base_url}/alerts.json"
     params = {
         'key': api_key,
         'q': location,
@@ -572,7 +572,7 @@ def get_forecast_weather(base_url, api_key, location, days):
 
 # Function to get Alerts
 def get_alerts(base_url, api_key, location):
-    alerts_url = f"{base_url}/forecast.json"
+    alerts_url = f"{base_url}/alerts.json"
     params = {
         'key': api_key,
         'q': location,
