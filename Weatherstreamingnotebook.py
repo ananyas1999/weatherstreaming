@@ -59,7 +59,7 @@ params = {
     'key': weatherapikey,
     'q': location,
 }
-response = requests.get(current_weather_url, params=params)
+response = requests.get(current_weather_url, params=params, timeout=30)
 
 if response.status_code == 200:
     current_weather = response.json()
@@ -94,7 +94,7 @@ def get_current_weather(base_url, api_key, location):
         'q': location,
         "aqi": 'yes'
     }
-    response = requests.get(current_weather_url, params=params)
+    response = requests.get(current_weather_url, params=params, timeout=30)
     return handle_response(response)
 
 # Function to get Forecast Data
@@ -105,7 +105,7 @@ def get_forecast_weather(base_url, api_key, location, days):
         "q": location,
         "days": days,
     }
-    response = requests.get(forecast_url, params=params)
+    response = requests.get(forecast_url, params=params, timeout=30)
     return handle_response(response)
 
 # Function to get Alerts
@@ -116,7 +116,7 @@ def get_alerts(base_url, api_key, location):
         'q': location,
         "alerts": 'yes'
     }
-    response = requests.get(alerts_url, params=params)
+    response = requests.get(alerts_url, params=params, timeout=30)
     return handle_response(response)
 
 # Flatten and merge the data
@@ -241,7 +241,7 @@ def get_current_weather(base_url, api_key, location):
         'q': location,
         "aqi": 'yes'
     }
-    response = requests.get(current_weather_url, params=params)
+    response = requests.get(current_weather_url, params=params, timeout=30)
     return handle_response(response)
 
 # Function to get Forecast Data
@@ -252,7 +252,7 @@ def get_forecast_weather(base_url, api_key, location, days):
         "q": location,
         "days": days,
     }
-    response = requests.get(forecast_url, params=params)
+    response = requests.get(forecast_url, params=params, timeout=30)
     return handle_response(response)
 
 # Function to get Alerts
@@ -263,7 +263,7 @@ def get_alerts(base_url, api_key, location):
         'q': location,
         "alerts": 'yes'
     }
-    response = requests.get(alerts_url, params=params)
+    response = requests.get(alerts_url, params=params, timeout=30)
     return handle_response(response)
 
 # Flatten and merge the data
@@ -389,7 +389,7 @@ def get_current_weather(base_url, api_key, location):
         'q': location,
         "aqi": 'yes'
     }
-    response = requests.get(current_weather_url, params=params)
+    response = requests.get(current_weather_url, params=params, timeout=30)
     return handle_response(response)
 
 # Function to get Forecast Data
@@ -400,7 +400,7 @@ def get_forecast_weather(base_url, api_key, location, days):
         "q": location,
         "days": days,
     }
-    response = requests.get(forecast_url, params=params)
+    response = requests.get(forecast_url, params=params, timeout=30)
     return handle_response(response)
 
 # Function to get Alerts
@@ -411,7 +411,7 @@ def get_alerts(base_url, api_key, location):
         'q': location,
         "alerts": 'yes'
     }
-    response = requests.get(alerts_url, params=params)
+    response = requests.get(alerts_url, params=params, timeout=30)
     return handle_response(response)
 
 # Flatten and merge the data
@@ -556,7 +556,7 @@ def get_current_weather(base_url, api_key, location):
         'q': location,
         "aqi": 'yes'
     }
-    response = requests.get(current_weather_url, params=params)
+    response = requests.get(current_weather_url, params=params, timeout=30)
     return handle_response(response)
 
 # Function to get Forecast Data
@@ -567,7 +567,7 @@ def get_forecast_weather(base_url, api_key, location, days):
         "q": location,
         "days": days,
     }
-    response = requests.get(forecast_url, params=params)
+    response = requests.get(forecast_url, params=params, timeout=30)
     return handle_response(response)
 
 # Function to get Alerts
@@ -578,7 +578,7 @@ def get_alerts(base_url, api_key, location):
         'q': location,
         "alerts": 'yes'
     }
-    response = requests.get(alerts_url, params=params)
+    response = requests.get(alerts_url, params=params, timeout=30)
     return handle_response(response)
 
 # Flatten and merge the data
