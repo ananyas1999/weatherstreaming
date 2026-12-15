@@ -24,6 +24,7 @@ A serverless weather data pipeline built with Azure Functions and Azure Event Hu
 - `Weather_function_app.py` - Azure Function that fetches, flattens, and streams weather data
 - `Weatherstreamingnotebook.py` - notebook version of the streaming logic
 - `Weatherreport.pbix` - Power BI report
+- `requirements.txt` - Python dependencies for the Azure Function
 
 ## Tech stack
 
