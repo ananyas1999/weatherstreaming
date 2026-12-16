@@ -81,10 +81,10 @@ import json
 
 # Function to handle the API response
 def handle_response(response):
-    if response.status_code == 200:
-        return response.json()
-    else:
-        return f"Error: {response.status_code}, {response.text}"
+    # Raise on HTTP errors instead of returning a string that
+    # flatten_data would fail on when calling .get().
+    response.raise_for_status()
+    return response.json()
 
 # Function to get current weather and air quality data
 def get_current_weather(base_url, api_key, location):
@@ -228,10 +228,10 @@ def send_event(event):
 
 # Function to handle the API response
 def handle_response(response):
-    if response.status_code == 200:
-        return response.json()
-    else:
-        return f"Error: {response.status_code}, {response.text}"
+    # Raise on HTTP errors instead of returning a string that
+    # flatten_data would fail on when calling .get().
+    response.raise_for_status()
+    return response.json()
 
 # Function to get current weather and air quality data
 def get_current_weather(base_url, api_key, location):
@@ -376,10 +376,10 @@ def send_event(event):
 
 # Function to handle the API response
 def handle_response(response):
-    if response.status_code == 200:
-        return response.json()
-    else:
-        return f"Error: {response.status_code}, {response.text}"
+    # Raise on HTTP errors instead of returning a string that
+    # flatten_data would fail on when calling .get().
+    response.raise_for_status()
+    return response.json()
 
 # Function to get current weather and air quality data
 def get_current_weather(base_url, api_key, location):
@@ -543,10 +543,10 @@ def send_event(event):
 
 # Function to handle the API response
 def handle_response(response):
-    if response.status_code == 200:
-        return response.json()
-    else:
-        return f"Error: {response.status_code}, {response.text}"
+    # Raise on HTTP errors instead of returning a string that
+    # flatten_data would fail on when calling .get().
+    response.raise_for_status()
+    return response.json()
 
 # Function to get current weather and air quality data
 def get_current_weather(base_url, api_key, location):
